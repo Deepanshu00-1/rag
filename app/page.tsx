@@ -110,7 +110,7 @@ export default function Home() {
           </button>
         </div>
 
-        {/* Documents List */}
+        {/*  Documents List  */}
         <div className="flex-1 overflow-y-auto px-6 py-4">
           {documents.length > 0 && (
             <div>
